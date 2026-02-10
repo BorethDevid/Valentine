@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Special Valentine's Question 💕</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Screen 1: Landing -->
+    <div id="screen1" class="screen active">
+        <div class="hearts-background"></div>
+        <div class="content">
+            <h1 class="main-title">Hey Beautiful...</h1>
+            <p class="subtitle">I have something special to ask you</p>
+            <button class="btn-primary" onclick="goToScreen(2)">Click Here 💖</button>
+        </div>
+    </div>
+
+    <!-- Screen 2: Love Letter -->
+    <div id="screen2" class="screen">
+        <div class="envelope-wrapper">
+            <div class="envelope">
+                <div class="envelope-flap"></div>
+                <div class="letter">
+                    <h2>My Dearest,</h2>
+                    <p>Every moment with you feels like magic. You make my world brighter, my days happier, and my heart fuller.</p>
+                    <p>Before I ask you something important, I want you to know all the reasons why you're so special to me...</p>
+                    <button class="btn-primary" onclick="goToScreen(3)">Continue 💕</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Screen 3: Reasons Why -->
+    <div id="screen3" class="screen">
+        <div class="content">
+            <h2 class="section-title">Why You're Amazing</h2>
+            <p class="instruction">Click on each heart to reveal 💖</p>
+            <div class="hearts-grid">
+                <div class="heart-card" onclick="revealReason(this)">
+                    <div class="heart-icon">💗</div>
+                    <div class="reason hidden">Your smile lights up my entire day</div>
+                </div>
+                <div class="heart-card" onclick="revealReason(this)">
+                    <div class="heart-icon">💖</div>
+                    <div class="reason hidden">You understand me like no one else</div>
+                </div>
+                <div class="heart-card" onclick="revealReason(this)">
+                    <div class="heart-icon">💕</div>
+                    <div class="reason hidden">Your laugh is my favorite sound</div>
+                </div>
+                <div class="heart-card" onclick="revealReason(this)">
+                    <div class="heart-icon">💝</div>
+                    <div class="reason hidden">You make everything more fun</div>
+                </div>
+                <div class="heart-card" onclick="revealReason(this)">
+                    <div class="heart-icon">💓</div>
+                    <div class="reason hidden">You inspire me to be better</div>
+                </div>
+                <div class="heart-card" onclick="revealReason(this)">
+                    <div class="heart-icon">💞</div>
+                    <div class="reason hidden">Being with you feels like home</div>
+                </div>
+            </div>
+            <button id="continueBtn" class="btn-primary hidden" onclick="goToScreen(4)">Ready for my question? 💝</button>
+        </div>
+    </div>
+
+    <!-- Screen 4: The Big Question -->
+    <div id="screen4" class="screen">
+        <div class="content">
+            <h1 class="big-question">Will You Be My Valentine? 💕</h1>
+            <div class="button-container">
+                <button class="btn-yes" onclick="handleYes()">Yes! 💖</button>
+                <button id="noBtn" class="btn-no" onmouseover="moveNoButton()" onclick="handleNo()">No</button>
+            </div>
+            <p class="hint">Choose wisely... 😊</p>
+        </div>
+    </div>
+
+    <!-- Screen 5: Celebration -->
+    <div id="screen5" class="screen">
+        <div class="confetti-container"></div>
+        <div class="content celebration">
+            <h1 class="celebration-title">Yay! 🎉💕</h1>
+            <p class="celebration-text">You just made me the happiest person!</p>
+            <p class="celebration-text">I can't wait to celebrate this Valentine's Day with you!</p>
+            <div class="heart-burst">
+                <span>💖</span>
+                <span>💕</span>
+                <span>💗</span>
+                <span>💝</span>
+                <span>💓</span>
+                <span>💞</span>
+            </div>
+            <p class="final-message">Love you so much! ❤️</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
